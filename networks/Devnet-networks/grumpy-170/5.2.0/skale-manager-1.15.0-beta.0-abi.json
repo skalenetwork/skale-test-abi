@@ -1,5 +1,6 @@
 {
-    "ContractManager": [
+    "contract_manager_address": "0xF90a3E7ddb35e0D8a8F5Edb9e8F94944862114e3",
+    "contract_manager_abi": [
         {
             "type": "error",
             "name": "ContractAlreadyAdded",
@@ -408,7 +409,8 @@
             "outputs": []
         }
     ],
-    "DelegationController": [
+    "delegation_controller_address": "0xD632186EadE4e29E894d186F130045448D4F2Cc4",
+    "delegation_controller_abi": [
         {
             "type": "event",
             "anonymous": false,
@@ -1320,7 +1322,8 @@
             "outputs": []
         }
     ],
-    "DelegationPeriodManager": [
+    "delegation_period_manager_address": "0x2D8a101709d6e164Ff53B4DC03e5A704556d1BD7",
+    "delegation_period_manager_abi": [
         {
             "type": "event",
             "anonymous": false,
@@ -1640,7 +1643,8 @@
             ]
         }
     ],
-    "Distributor": [
+    "distributor_address": "0xfFA24d356DF9a6af70F5643bCbbC854A54a7732C",
+    "distributor_abi": [
         {
             "type": "error",
             "name": "BountyIsLocked",
@@ -2151,7 +2155,8 @@
             "outputs": []
         }
     ],
-    "Punisher": [
+    "punisher_address": "0x282dCF9439e8E877f42c34e5b90F8575F2eaE4Bb",
+    "punisher_abi": [
         {
             "type": "event",
             "anonymous": false,
@@ -2520,7 +2525,8 @@
             "outputs": []
         }
     ],
-    "SlashingTable": [
+    "slashing_table_address": "0x5546921E6C726229CE8e7e79fFD3354e83086B95",
+    "slashing_table_abi": [
         {
             "type": "event",
             "anonymous": false,
@@ -2826,7 +2832,8 @@
             "outputs": []
         }
     ],
-    "TimeHelpers": [
+    "time_helpers_address": "0x3B15F5F7d42FE59e82cC8D61013531BF4E42CA5d",
+    "time_helpers_abi": [
         {
             "type": "function",
             "name": "addDays",
@@ -2991,7 +2998,8 @@
             ]
         }
     ],
-    "TokenState": [
+    "token_state_address": "0x0052C45Cca12A1D1d6e390081013b63f495510c2",
+    "token_state_abi": [
         {
             "type": "event",
             "anonymous": false,
@@ -3325,7 +3333,8 @@
             "outputs": []
         }
     ],
-    "ValidatorService": [
+    "validator_service_address": "0x4f71eCf3D00Dd8D0aE38F8147753395a20Ea8e69",
+    "validator_service_abi": [
         {
             "type": "error",
             "name": "AcceptingRequestIsAlreadyDisabled",
@@ -4578,7 +4587,8 @@
             ]
         }
     ],
-    "ConstantsHolder": [
+    "constants_holder_address": "0x02622b3BF1868Bcf6b30754E32Cb27D62541F8c9",
+    "constants_holder_abi": [
         {
             "type": "event",
             "anonymous": false,
@@ -5567,7 +5577,8 @@
             "outputs": []
         }
     ],
-    "Nodes": [
+    "nodes_address": "0x615B440Be4989E0642e8fc6Cb2a216d472eA7267",
+    "nodes_abi": [
         {
             "type": "error",
             "name": "IpAndPublicIpIsDifferent",
@@ -7203,7 +7214,8 @@
             ]
         }
     ],
-    "NodeRotation": [
+    "node_rotation_address": "0x44007Fa88dFBC53A8c9b28d4DC83C43Fb57732f8",
+    "node_rotation_abi": [
         {
             "type": "event",
             "anonymous": false,
@@ -7745,7 +7757,8 @@
             ]
         }
     ],
-    "SchainsInternal": [
+    "schains_internal_address": "0x7aEa30a837F8bc33B1d4Ab54EE1f41EE24c9cf6A",
+    "schains_internal_abi": [
         {
             "type": "event",
             "anonymous": false,
@@ -9208,7 +9221,8 @@
             ]
         }
     ],
-    "Schains": [
+    "schains_address": "0xb0abC1519068AdC3103e7f8Bddf6a3D0A57bEE3d",
+    "schains_abi": [
         {
             "type": "error",
             "name": "DkgWasNotFailed",
@@ -9971,7 +9985,8 @@
             ]
         }
     ],
-    "Decryption": [
+    "decryption_address": "0x89144f26D3a672031Cb6A2539e5a0d9148F8D03d",
+    "decryption_abi": [
         {
             "type": "function",
             "name": "decrypt",
@@ -10019,7 +10034,8 @@
             ]
         }
     ],
-    "ECDH": [
+    "e_c_d_h_address": "0xeeC7DA914EEae075F3ba94FB5bd11D4628Fd3A11",
+    "e_c_d_h_abi": [
         {
             "type": "function",
             "name": "deriveKey",
@@ -10355,7 +10371,8 @@
             ]
         }
     ],
-    "KeyStorage": [
+    "key_storage_address": "0x18F4E3831Ac27d91E70e79e15A3674E57f0099a6",
+    "key_storage_abi": [
         {
             "type": "event",
             "anonymous": false,
@@ -10822,7 +10839,8 @@
             "outputs": []
         }
     ],
-    "SkaleDKG": [
+    "skale_d_k_g_address": "0x23dbF425f8188f9d323FD48160927b5aDF4a8067",
+    "skale_d_k_g_abi": [
         {
             "type": "error",
             "name": "GroupIsNotCreated",
@@ -12296,7 +12314,8 @@
             ]
         }
     ],
-    "SkaleVerifier": [
+    "skale_verifier_address": "0xA2ab2161D0DFBAFFb071BFb600a93d884D46DADe",
+    "skale_verifier_abi": [
         {
             "type": "event",
             "anonymous": false,
@@ -12609,7 +12628,8 @@
             ]
         }
     ],
-    "SkaleManager": [
+    "skale_manager_address": "0xB50D0C9A754F93F7b1E5a37E61dc23528493e4CA",
+    "skale_manager_abi": [
         {
             "type": "event",
             "anonymous": false,
@@ -13102,7 +13122,8 @@
             ]
         }
     ],
-    "BountyV2": [
+    "bounty_v2_address": "0x2972fFf35D9A0d441e05B98436298cC7Ea633e3f",
+    "bounty_v2_abi": [
         {
             "type": "event",
             "anonymous": false,
@@ -13823,7 +13844,8 @@
             "outputs": []
         }
     ],
-    "Wallets": [
+    "wallets_address": "0x78470d2088aed02e90294859b8c923b6625fa720",
+    "wallets_abi": [
         {
             "type": "event",
             "anonymous": false,
@@ -14364,7 +14386,8 @@
             "stateMutability": "payable"
         }
     ],
-    "SyncManager": [
+    "sync_manager_address": "0x54e2Ed039cB6Df9D52a1B0CcE7dDa5dB03807286",
+    "sync_manager_abi": [
         {
             "type": "event",
             "anonymous": false,
@@ -14775,7 +14798,8 @@
             "outputs": []
         }
     ],
-    "PaymasterController": [
+    "paymaster_controller_address": "0x034aAA7713a0ba68875Baf062d6Cbb46095EB54b",
+    "paymaster_controller_abi": [
         {
             "type": "error",
             "name": "EuropaChainHashIsNotSet",
@@ -15248,7 +15272,8 @@
             "outputs": []
         }
     ],
-    "SkaleToken": [
+    "skale_token_address": "0xC9e85A42F530aAa34f5a4183eAc342B76DBD41dF",
+    "skale_token_abi": [
         {
             "type": "constructor",
             "stateMutability": "undefined",
@@ -16167,7 +16192,8 @@
             ]
         }
     ],
-    "TimeHelpersWithDebug": [
+    "time_helpers_with_debug_address": "0x9B018196C33A83ADF83059775E59a556eA4B4366",
+    "time_helpers_with_debug_abi": [
         {
             "type": "event",
             "anonymous": false,
